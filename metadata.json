@@ -1,6 +1,6 @@
 {
   "name": "puppetlabs-firewall",
-  "version": "8.5.0",
+  "version": "8.6.0",
   "author": "puppetlabs",
   "summary": "Manages Firewalls such as iptables",
   "license": "Apache-2.0",
@@ -81,10 +81,10 @@
   "requirements": [
     {
       "name": "puppet",
-      "version_requirement": ">= 8.0.0 < 9.0.0"
+      "version_requirement": ">= 8.0.0 < 10.0.0"
     }
   ],
   "template-url": "https://github.com/puppetlabs/pdk-templates.git#main",
-  "template-ref": "heads/main-0-g2e8990c",
-  "pdk-version": "3.8.0"
+  "template-ref": "heads/main-0-g8ca954f",
+  "pdk-version": "4.0.1"
 }
