@@ -58,7 +58,7 @@ def fetch_os_name
 end
 
 def fetch_os_version
-  @fetch_os_name ||= LitmusHelper.instance.run_shell('facter os.release.full').stdout.delete("\n")
+  @fetch_os_version ||= LitmusHelper.instance.run_shell('facter os.release.major').stdout.delete("\n")
 end
 
 RSpec.configure do |c|
